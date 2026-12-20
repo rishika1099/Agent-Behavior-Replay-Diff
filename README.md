@@ -1,3 +1,5 @@
+> **Archived.** This project is now part of [LLM-Routing-Guards-And-Calibration-Pipeline](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline), where it is developed further. Its code, results and history are in [`sources/Agent-Behavior-Replay-Diff`](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline/tree/main/sources/Agent-Behavior-Replay-Diff).
+
 # Agent Record & Replay
 
 The CI layer that tool-using agents do not yet have. When you change an agent's
